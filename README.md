@@ -40,6 +40,6 @@ Connect the village to the underground route and playtest how easily groups find
 
 ---
 
-[Caio Rebouças](https://github.com/caiovitor2006-gif)  ·  AI Application Developer  ·  [More projects](https://caiovitor2006-gif.github.io/)
+[Caio Rebouças](https://github.com/caiovitor2006-gif)  ·  Software Developer  ·  [More projects](https://caiovitor2006-gif.github.io/)
 
 *Public case study. The application source and working data remain private.*
